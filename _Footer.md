@@ -1,0 +1,1 @@
+### © 2025 Trip Logs by Heriberto Perez Huertas. All rights reserved.
